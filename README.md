@@ -1,19 +1,14 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Mazhar Hussain, Battery Modeling Engineer, Ph.D., IIT Patna. In between sea and sky.">
+  <img src="assets/hero-light.svg" width="100%" alt="Mazhar Hussain, Battery Modeling Engineer. In between sea and sky.">
 </picture>
 
 <p align="center">
   <a href="https://mazharhs.github.io"><b>Website</b></a> &nbsp;·&nbsp;
-  <a href="https://in.linkedin.com/in/mazhar-h">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://scholar.google.com/citations?user=23cbE5QAAAAJ&hl=en">Scholar</a> &nbsp;·&nbsp;
-  <a href="https://orcid.org/0000-0003-4173-4599">ORCID</a> &nbsp;·&nbsp;
-  <a href="mailto:munnavar016@gmail.com">Email</a>
+  <a href="https://in.linkedin.com/in/mazhar-h">LinkedIn</a>
 </p>
 
 A lithium-ion cell is happiest in a narrow band of temperature. Too hot and it ages; too uneven and the whole pack fails early. **I work to hold that band**: modeling how heat is born inside a cell, designing the cooling that carries it away, and building the algorithms that estimate its charge and health.
-
-Most recently I was a Battery Modeling Engineer at SmartHelio, working on Kalman-filter SOC estimation and SOH and fault models for grid storage. Before that came a Ph.D. at IIT Patna, where I built the test rig for an ANRF-funded project on battery cooling for EVs.
 
 ## Ways to cool a battery
 
@@ -23,8 +18,6 @@ Most recently I was a Battery Modeling Engineer at SmartHelio, working on Kalman
 | **A cold plate**: nanofluid running between pouch cells | [Int. Comm. in Heat and Mass Transfer, 2024](https://www.sciencedirect.com/science/article/pii/S0735193324008418) |
 | **A material that melts**: cells encased in phase-change material | [Journal of Energy Storage, 2023](https://www.sciencedirect.com/science/article/pii/S2352152X23006874) |
 | **A melting jacket**: a 4S2P pack under drive-cycle load | [Springer book chapter, 2024](https://link.springer.com/chapter/10.1007/978-981-99-7827-4_30) |
-
-An experimental study from the test rig is under review.
 
 ## After hours, I build apps
 
@@ -55,5 +48,3 @@ Nine free web apps on subjects I care about. They open in any browser, and you c
 **Cells and packs** &nbsp; PyBaMM, MATLAB-Simulink, equivalent circuit models, Kalman filters<br>
 **Heat and flow** &nbsp; ANSYS, COMSOL, STAR-CCM+, GT-Suite<br>
 **Data and code** &nbsp; Python, TensorFlow, scikit-learn, SQL
-
-Open to research collaborations and roles in battery engineering. [Write to me](mailto:munnavar016@gmail.com) or find me on [LinkedIn](https://in.linkedin.com/in/mazhar-h).
